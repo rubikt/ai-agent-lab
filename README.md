@@ -1,6 +1,6 @@
 # ai-agent-lab
 
-50 ngày xây AI agent từ HTTP thô lên hệ thống có eval và observability.
+70 ngày xây AI agent từ HTTP thô lên hệ thống có eval và observability.
 
 | Tuần | Thư mục | Nội dung |
 |---|---|---|
